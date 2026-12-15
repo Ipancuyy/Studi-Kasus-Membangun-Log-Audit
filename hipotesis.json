@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-10T17:23:26",
+  "sidik": "f00dbc22e826",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.0,
+      "alasan": "Threading cocok untuk unduhan karena sebagian besar waktu digunakan untuk menunggu respons server."
+    },
+    "W1-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.5,
+      "alasan": "Multiprocessing memungkinkan beberapa proses melakukan unduhan secara bersamaan."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.0,
+      "alasan": "Asyncio dapat menangani banyak permintaan unduhan ketika permintaan lain sedang menunggu respons server."
+    },
+    "W2-V2": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 0.9,
+      "alasan": "Threading pada pengolahan gambar dapat terkendala GIL karena pekerjaan lebih banyak menggunakan CPU."
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.5,
+      "alasan": "Multiprocessing dapat membagi pengolahan gambar ke beberapa proses sehingga pekerjaan CPU dapat berjalan paralel."
+    },
+    "W2-V4a": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 0.8,
+      "alasan": "Coroutine biasa tidak menjalankan pengolahan gambar secara paralel sehingga pekerjaan CPU tetap dilakukan satu per satu."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.2,
+      "alasan": "Process Pool memungkinkan pengolahan gambar berjalan di beberapa proses meskipun terdapat overhead komunikasi dan pembagian tugas."
+    }
+  }
+}

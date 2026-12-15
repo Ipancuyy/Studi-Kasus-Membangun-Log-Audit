@@ -1,0 +1,47 @@
+{
+  "kelompok": 2,
+  "anggota": [
+    [
+      "Nayla Saptanita Ramadhani",
+      "26031554084Asyifa Verneza",
+      " 26031554073Muhammad Ivan",
+      "26031554133"
+    ]
+  ],
+  "konfig": {
+    "seed": 2200,
+    "n_file": 500,
+    "delay_ms": [
+      30,
+      100
+    ],
+    "ukuran_kb": [
+      20,
+      100
+    ],
+    "n_gambar": 600,
+    "sisi_gambar": 150,
+    "ambang": 225,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "4b6dc11b",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 4.0,
+    "gil_aktif": true
+  }
+}
